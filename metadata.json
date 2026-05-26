@@ -1,0 +1,6 @@
+{
+  "name": "Smart Load",
+  "description": "Smart Electrical Load Management with ESP8266 Integration",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

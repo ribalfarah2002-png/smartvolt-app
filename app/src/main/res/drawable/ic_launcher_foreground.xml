@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Smart Control Meter Dial -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M 30,30 A 34,34 0 1,0 78,30" />
+        
+    <!-- Ticks on the Dial -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M 28,28 L 33,33 M 80,28 L 75,33 M 54,16 L 54,22" />
+
+    <!-- Highly Energetic Lightning Bolt (⚡) -->
+    <path
+        android:fillColor="#FFFFC107"
+        android:pathData="M 54,24 L 38,58 L 51,58 L 46,86 L 72,48 L 57,48 Z" />
+</vector>
